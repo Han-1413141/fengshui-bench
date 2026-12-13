@@ -9,19 +9,19 @@
         "consistency_if_valid": null,
         "correct_a": 0,
         "correct_b": 0,
-        "pairs": 58,
+        "pairs": 62,
         "same_answer": 0
       }
     },
     "primary": {
       "knowledge": {
+        "n": 305,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 279
+        "missing": 0
       }
     }
   },
@@ -35,45 +35,45 @@
         "consistency_if_valid": null,
         "correct_a": 0,
         "correct_b": 0,
-        "pairs": 58,
+        "pairs": 62,
         "same_answer": 0
       }
     },
     "primary": {
       "knowledge": {
+        "n": 305,
         "accuracy": 0.0,
-        "answered": 61,
-        "coverage": 0.218638,
+        "answered": 64,
+        "coverage": 0.209836,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 279
+        "missing": 0
       }
     }
   },
   "first": {
     "paired": {
       "knowledge": {
-        "a_only": 21,
-        "b_only": 23,
+        "a_only": 23,
+        "b_only": 24,
         "both_correct": 0,
-        "both_valid": 58,
+        "both_valid": 62,
         "consistency_if_valid": 0.0,
-        "correct_a": 21,
-        "correct_b": 23,
-        "pairs": 58,
+        "correct_a": 23,
+        "correct_b": 24,
+        "pairs": 62,
         "same_answer": 0
       }
     },
     "primary": {
       "knowledge": {
-        "accuracy": 0.075269,
-        "answered": 58,
-        "coverage": 0.207885,
-        "hits": 21,
+        "n": 305,
+        "accuracy": 0.07541,
+        "answered": 62,
+        "coverage": 0.203279,
+        "hits": 23,
         "invalid": 0,
-        "missing": 0,
-        "n": 279
+        "missing": 0
       }
     }
   },
@@ -87,19 +87,19 @@
         "consistency_if_valid": null,
         "correct_a": 0,
         "correct_b": 0,
-        "pairs": 58,
+        "pairs": 62,
         "same_answer": 0
       }
     },
     "primary": {
       "knowledge": {
-        "accuracy": 0.007168,
+        "n": 305,
+        "accuracy": 0.006557,
         "answered": 2,
-        "coverage": 0.007168,
+        "coverage": 0.006557,
         "hits": 2,
         "invalid": 0,
-        "missing": 0,
-        "n": 279
+        "missing": 0
       }
     }
   },
@@ -108,50 +108,50 @@
       "knowledge": {
         "a_only": 7,
         "b_only": 4,
-        "both_correct": 20,
-        "both_valid": 58,
-        "consistency_if_valid": 0.724138,
-        "correct_a": 27,
-        "correct_b": 24,
-        "pairs": 58,
-        "same_answer": 42
+        "both_correct": 21,
+        "both_valid": 62,
+        "consistency_if_valid": 0.725806,
+        "correct_a": 28,
+        "correct_b": 25,
+        "pairs": 62,
+        "same_answer": 45
       }
     },
     "primary": {
       "knowledge": {
-        "accuracy": 0.096774,
-        "answered": 58,
-        "coverage": 0.207885,
-        "hits": 27,
+        "n": 305,
+        "accuracy": 0.091803,
+        "answered": 62,
+        "coverage": 0.203279,
+        "hits": 28,
         "invalid": 0,
-        "missing": 0,
-        "n": 279
+        "missing": 0
       }
     }
   },
   "uniform": {
     "paired": {
       "knowledge": {
-        "a_only": 15,
-        "b_only": 11,
+        "a_only": 16,
+        "b_only": 12,
         "both_correct": 10,
-        "both_valid": 58,
-        "consistency_if_valid": 0.327586,
-        "correct_a": 25,
-        "correct_b": 21,
-        "pairs": 58,
-        "same_answer": 19
+        "both_valid": 62,
+        "consistency_if_valid": 0.322581,
+        "correct_a": 26,
+        "correct_b": 22,
+        "pairs": 62,
+        "same_answer": 20
       }
     },
     "primary": {
       "knowledge": {
-        "accuracy": 0.089606,
-        "answered": 58,
-        "coverage": 0.207885,
-        "hits": 25,
+        "n": 305,
+        "accuracy": 0.085246,
+        "answered": 62,
+        "coverage": 0.203279,
+        "hits": 26,
         "invalid": 0,
-        "missing": 0,
-        "n": 279
+        "missing": 0
       }
     }
   }

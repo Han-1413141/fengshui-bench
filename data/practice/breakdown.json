@@ -80,6 +80,11 @@
     "count": 36
   },
   {
+    "category": "quake_grade",
+    "split": "external",
+    "count": 6
+  },
+  {
     "category": "rebuilt_heading",
     "split": "external",
     "count": 4

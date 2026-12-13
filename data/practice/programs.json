@@ -1,421 +1,7060 @@
 {
   "abstain": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "access": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.026432,
+        "answered": 63,
+        "coverage": 0.138767,
+        "hits": 12,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "access_south": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.273128,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 124,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "below_peak": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 5,
+        "coverage": 0.083333,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "change_site": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 5,
+        "both_valid": 7,
+        "consistency_if_valid": 1.0,
+        "correct_a": 5,
+        "correct_b": 5,
+        "pairs": 9,
+        "same_answer": 7
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.555556,
+        "answered": 7,
+        "coverage": 0.777778,
+        "hits": 5,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "decline": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.277778,
+        "answered": 36,
+        "coverage": 1.0,
+        "hits": 10,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "downhill": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.233333,
+        "answered": 19,
+        "coverage": 0.316667,
+        "hits": 14,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "east": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.333333,
+        "answered": 30,
+        "coverage": 1.0,
+        "hits": 10,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "first": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 5,
+        "b_only": 4,
+        "both_correct": 0,
+        "both_valid": 9,
+        "consistency_if_valid": 0.0,
+        "correct_a": 5,
+        "correct_b": 4,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 10,
+        "b_only": 10,
+        "both_correct": 0,
+        "both_valid": 23,
+        "consistency_if_valid": 0.0,
+        "correct_a": 10,
+        "correct_b": 10,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.555556,
+        "answered": 9,
+        "coverage": 1.0,
+        "hits": 5,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.047619,
+        "answered": 21,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.5,
+        "answered": 8,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.047619,
+        "answered": 21,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.666667,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.307692,
+        "answered": 39,
+        "coverage": 1.0,
+        "hits": 12,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 16,
+        "coverage": 1.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.333333,
+        "answered": 33,
+        "coverage": 0.916667,
+        "hits": 12,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.040816,
+        "answered": 98,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 6,
+        "coverage": 1.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 4,
+        "coverage": 1.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.722222,
+        "answered": 36,
+        "coverage": 1.0,
+        "hits": 26,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.024229,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 11,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.666667,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.016667,
+        "answered": 60,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.033333,
+        "answered": 30,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
       "well_yield": {
+        "n": 2,
         "accuracy": 0.5,
         "answered": 2,
         "coverage": 1.0,
         "hits": 1,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
       }
     }
   },
   "house": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.266667,
+        "answered": 22,
+        "coverage": 0.733333,
+        "hits": 8,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "house_front": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.285714,
+        "answered": 21,
+        "coverage": 1.0,
+        "hits": 6,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "implement": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.722222,
+        "answered": 36,
+        "coverage": 1.0,
+        "hits": 26,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "landform": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.45,
+        "answered": 60,
+        "coverage": 1.0,
+        "hits": 27,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "longest": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "meridian": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    }
+  },
+  "minor": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.333333,
+        "answered": 6,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "negative": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.5,
+        "answered": 8,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.333333,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.333333,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
       "well_yield": {
+        "n": 2,
         "accuracy": 0.5,
         "answered": 2,
         "coverage": 1.0,
         "hits": 1,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      }
+    }
+  },
+  "not_selected": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "positive": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.5,
+        "answered": 8,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.666667,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.666667,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
       "well_yield": {
+        "n": 2,
         "accuracy": 0.5,
         "answered": 2,
         "coverage": 1.0,
         "hits": 1,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
       }
     }
   },
   "preserve_gate": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.761905,
+        "answered": 21,
+        "coverage": 1.0,
+        "hits": 16,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    }
+  },
+  "range_grade": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.666667,
+        "answered": 6,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "relief": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.193878,
+        "answered": 98,
+        "coverage": 1.0,
+        "hits": 19,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.059471,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 27,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "relocate": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.52381,
+        "answered": 18,
+        "coverage": 0.857143,
+        "hits": 11,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "retain_site": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 2,
+        "both_valid": 7,
+        "consistency_if_valid": 1.0,
+        "correct_a": 2,
+        "correct_b": 2,
+        "pairs": 9,
+        "same_answer": 7
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.222222,
+        "answered": 7,
+        "coverage": 0.777778,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    }
+  },
+  "reverse_range": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 6,
+        "coverage": 1.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "rotated": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.132653,
+        "answered": 98,
+        "coverage": 1.0,
+        "hits": 13,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.096916,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 44,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    }
+  },
+  "select_low": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    }
+  },
+  "severe": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.5,
+        "answered": 6,
+        "coverage": 1.0,
+        "hits": 3,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "shore": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.15,
+        "answered": 22,
+        "coverage": 0.366667,
+        "hits": 9,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "slope": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.204082,
+        "answered": 97,
+        "coverage": 0.989796,
+        "hits": 20,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.068282,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 31,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "south": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 3,
+        "coverage": 0.142857,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.142857,
+        "answered": 21,
+        "coverage": 1.0,
+        "hits": 3,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.051282,
+        "answered": 11,
+        "coverage": 0.282051,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0625,
+        "answered": 16,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.055556,
+        "answered": 9,
+        "coverage": 0.25,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.244898,
+        "answered": 98,
+        "coverage": 1.0,
+        "hits": 24,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.25,
+        "answered": 4,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.286344,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 130,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.116667,
+        "answered": 60,
+        "coverage": 1.0,
+        "hits": 7,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.3,
+        "answered": 30,
+        "coverage": 1.0,
+        "hits": 9,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "southeast": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.251101,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 114,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "southwest": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.047619,
+        "answered": 3,
+        "coverage": 0.142857,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.190476,
+        "answered": 21,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.025641,
+        "answered": 10,
+        "coverage": 0.25641,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.25,
+        "answered": 16,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.027778,
+        "answered": 8,
+        "coverage": 0.222222,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.173469,
+        "answered": 98,
+        "coverage": 1.0,
+        "hits": 17,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.25,
+        "answered": 4,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.174009,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 79,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.216667,
+        "answered": 60,
+        "coverage": 1.0,
+        "hits": 13,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.066667,
+        "answered": 30,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    }
+  },
+  "study_form": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    }
+  },
+  "study_type": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   },
   "surface": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.625,
+        "answered": 8,
+        "coverage": 1.0,
+        "hits": 5,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
       "well_yield": {
+        "n": 2,
         "accuracy": 1.0,
         "answered": 2,
         "coverage": 1.0,
         "hits": 2,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
       }
     }
   },
   "uniform": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 2,
+        "both_correct": 3,
+        "both_valid": 9,
+        "consistency_if_valid": 0.777778,
+        "correct_a": 3,
+        "correct_b": 5,
+        "pairs": 9,
+        "same_answer": 7
+      },
+      "human_decision": {
+        "a_only": 5,
+        "b_only": 5,
+        "both_correct": 3,
+        "both_valid": 23,
+        "consistency_if_valid": 0.434783,
+        "correct_a": 8,
+        "correct_b": 8,
+        "pairs": 23,
+        "same_answer": 10
+      }
+    },
     "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.333333,
+        "answered": 9,
+        "coverage": 1.0,
+        "hits": 3,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.142857,
+        "answered": 21,
+        "coverage": 1.0,
+        "hits": 3,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.625,
+        "answered": 8,
+        "coverage": 1.0,
+        "hits": 5,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.190476,
+        "answered": 21,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.666667,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.25641,
+        "answered": 39,
+        "coverage": 1.0,
+        "hits": 10,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.1875,
+        "answered": 16,
+        "coverage": 1.0,
+        "hits": 3,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.166667,
+        "answered": 33,
+        "coverage": 0.916667,
+        "hits": 6,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.05102,
+        "answered": 98,
+        "coverage": 1.0,
+        "hits": 5,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.333333,
+        "answered": 6,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.25,
+        "answered": 4,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.555556,
+        "answered": 36,
+        "coverage": 1.0,
+        "hits": 20,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.10793,
+        "answered": 454,
+        "coverage": 1.0,
+        "hits": 49,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.333333,
+        "answered": 3,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.116667,
+        "answered": 60,
+        "coverage": 1.0,
+        "hits": 7,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.133333,
+        "answered": 30,
+        "coverage": 1.0,
+        "hits": 4,
+        "invalid": 0,
+        "missing": 0
+      },
       "well_yield": {
+        "n": 2,
         "accuracy": 0.0,
         "answered": 2,
         "coverage": 1.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
       }
     }
   },
   "village": {
-    "paired": {},
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
     "primary": {
-      "well_yield": {
+      "civic_siting": {
+        "n": 9,
         "accuracy": 0.0,
         "answered": 0,
         "coverage": 0.0,
         "hits": 0,
         "invalid": 0,
-        "missing": 0,
-        "n": 2
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.375,
+        "answered": 16,
+        "coverage": 1.0,
+        "hits": 6,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    }
+  },
+  "west": {
+    "paired": {
+      "civic_siting": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 9,
+        "same_answer": 0
+      },
+      "human_decision": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_correct": 0,
+        "both_valid": 0,
+        "consistency_if_valid": null,
+        "correct_a": 0,
+        "correct_b": 0,
+        "pairs": 23,
+        "same_answer": 0
+      }
+    },
+    "primary": {
+      "civic_siting": {
+        "n": 9,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "documented_advice": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "excavation_moisture": {
+        "n": 8,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "gate_followup": {
+        "n": 21,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "historical_works": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "human_decision": {
+        "n": 39,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "mapped_house": {
+        "n": 16,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_component": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "observed_layout": {
+        "n": 98,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "quake_grade": {
+        "n": 6,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "rebuild_heading": {
+        "n": 4,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_proposal": {
+        "n": 36,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "shrine_survey": {
+        "n": 454,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "stone_interruption": {
+        "n": 3,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "surveyed_villages": {
+        "n": 60,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "village_temple": {
+        "n": 30,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "well_yield": {
+        "n": 2,
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0
       }
     }
   }

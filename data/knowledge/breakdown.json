@@ -7,7 +7,7 @@
   {
     "category": "应用",
     "split": "external",
-    "count": 33
+    "count": 41
   },
   {
     "category": "应用",
@@ -22,7 +22,7 @@
   {
     "category": "推理",
     "split": "external",
-    "count": 26
+    "count": 33
   },
   {
     "category": "推理",
@@ -37,7 +37,7 @@
   {
     "category": "理解",
     "split": "external",
-    "count": 17
+    "count": 20
   },
   {
     "category": "理解",
@@ -52,7 +52,7 @@
   {
     "category": "辨析",
     "split": "external",
-    "count": 27
+    "count": 35
   },
   {
     "category": "辨析",

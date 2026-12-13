@@ -31,8 +31,10 @@ python -X utf8 example.py --check
 
 | 想测什么 | 所有公开题目 | 附答案、可本地评分 |
 | --- | --- | --- |
-| 根据地形、备选地点和建筑资料判断实际选择、朝向或布局 | [840 道选址与布局题](data/practice/questions.jsonl) | [60 道开发题](data/practice/development.jsonl) |
-| 读懂指定版本的风水文献并应用其中的规则 | [279 道知识题](data/knowledge/questions.jsonl) | [15 道开发题](data/knowledge/development.jsonl) |
+| 根据地形、备选地点和建筑资料判断实际选择、朝向或布局 | [846 道选址与布局题](data/practice/questions.jsonl) | [60 道开发题](data/practice/development.jsonl) |
+| 读懂风水文献、辨识罗盘用法和测量条件 | [305 道知识题](data/knowledge/questions.jsonl) | [15 道开发题](data/knowledge/development.jsonl) |
+
+本版补入 6 处历史建筑的震后鉴定记录和 26 道有关方位、相地与罗盘实物的知识题。6 处建筑经历了同一次地震。两卷分别报告成绩。
 
 每次只把一道题的 `input` 和 `prompt` 发给模型，按示例保存每题的原始题号和回答。把实测卷的答卷存为 `answers.jsonl` 后运行以下命令。
 
@@ -42,7 +44,7 @@ python -X utf8 score.py practice answers.jsonl
 
 ## 怎么读成绩
 
-840 道实测题来自 184 组地点或相关事件。同一地点可以问好几个问题。报告成绩时，选址决定、朝向和宅院布局应分别列出。
+846 道实测题来自 185 组地点或相关事件。同一地点可以问好几个问题。报告成绩时，选址决定、朝向和宅院布局应分别列出。
 
 例如，在有记录的 39 个选址、迁改和布置决定中，固定选第一项的程序答对 12 个。这个数字只适合与同一批题的答案比较。这里核对的是人们实际怎么选、建筑实际怎么建。
 

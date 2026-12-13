@@ -4,10 +4,10 @@
 
 | 任务 | 开发 | 测试 | 来源留出 | 合计 |
 | --- | ---: | ---: | ---: | ---: |
-| 实际决定与现场复原 | 60 | 49 | 731 | 840 |
-| 文献理解与应用 | 15 | 161 | 103 | 279 |
+| 实际决定与现场复原 | 60 | 49 | 737 | 846 |
+| 文献理解与应用 | 15 | 161 | 129 | 305 |
 
-实测题按地点或关联事件可分为 184 组。把共享候选地点、来源和地区的材料进一步合并，得到 60 组。知识题涉及 13 个文献家族。全部题面可以下载，**开发卷共 75 题可直接离线判分**。其他答案由主持人分开保管。
+实测题按地点或关联事件可分为 185 组。把共享候选地点、来源和地区的材料进一步合并，得到 61 组。知识题涉及 14 个文献家族。全部题面可以下载，**开发卷共 75 题可直接离线判分**。其他答案由主持人分开保管。
 
 ## 怎么测试模型
 
@@ -29,11 +29,18 @@ python -X utf8 score.py knowledge local/knowledge.jsonl
 
 [实测分项](data/practice/breakdown.json) · [实测程序对照](data/practice/programs.json) · [知识分项](data/knowledge/breakdown.json) · [知识程序对照](data/knowledge/programs.json)
 
+### 0.6.0 的新增题
+
+- 实测卷增加 6 处历史建筑的震后受损等级。题面给出地震和场地条件，按事后文物鉴定记录评分。原表 43 行中有 26 处满足资料要求，主卷只保留与旧题场址足够远的 6 处。它们共享一次地震，按 1 组计算。重建的震前资料有时间差，这项结果只用于历史记录复原。
+- 知识卷增加 26 道题，涉及韩国相地、方位民俗、罗盘实物和用法。按题面给出的文本或器物范围判断。全卷共 243 道短答、62 道带备选项的题，理解、辨析、推理和应用分别为 52、78、79 和 96 道。
+- [实测程序对照](data/practice/programs.json)按公开主卷的各项任务分列，`n` 是分母，`answered` 是作答数，`hits` 是命中数。程序可以只回答适用的题。知识卷另列程序成绩，换序试卷只用于一致性分析。所有程序成绩均由固定规则产生。
+- 公开开发卷保持 60 道实测、15 道知识。评分时只交开发题号。主卷内的其他题可以独立保存模型作答，标准答案由主持人保管。
+
 ## 数据出处
 
 - Xue Q.、Jin X.、Cheng Y.、Yang X. 与 Zhou Y. 的 [CCWAD v3 城市资料](https://doi.org/10.6084/m9.figshare.14112968.v3)，附[原始压缩包](data/open/CCWAD-v3.zip)。
 - Norma Camilla Baratta 和 Giulio Magli 的 [Remote Sensing 论文](https://doi.org/10.3390/rs17010161)，附[原始补充材料](data/open/remotesensing-17-00161-s001.zip)。
-- 上述两份开放原件按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 保留原包。城市资料用于独立的参照任务。有关城市主轴、城垣网格与图角的附测均未计入 840 题。
+- 上述两份开放原件按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 保留原包。城市资料用于独立的参照任务。有关城市主轴、城垣网格与图角的附测均未计入 846 题。
 - 古籍题注明底本。部分转录据中文维基文库和 Kanripo 的[《青囊奥语》](https://github.com/kanripo/KR3g0023)、[《天玉经》](https://github.com/kanripo/KR3g0024)等资料整理。电子转录与衍生内容沿用各来源署名和相同方式共享条款。其他档案、调查与史料参见[来源目录](data/sources.json)及[辅助资料链接](data/source-links.json)。
 
-当前版本为 0.5.0。[题量与校验信息](data/catalog.json) · [五术基准集总目录](https://github.com/Han-1413141/five-arts-bench)
+当前版本为 0.6.0。[题量与校验信息](data/catalog.json) · [五术基准集总目录](https://github.com/Han-1413141/five-arts-bench)
