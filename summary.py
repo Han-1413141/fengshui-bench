@@ -31,6 +31,10 @@ if __name__ == "__main__":
     print(meta["name"])
     for row in meta["assessments"]:
         print("实测" if row["task"] == "practice" else "知识", row["version"])
-        print("  研究版", row["study_count"], row["unit"], "独立分组", row["groups"])
+        print("  卷内规模", row["study_count"], row["unit"], "独立分组", row["groups"])
+        historical = row.get("historical_study")
+        if historical:
+            print("  原版", historical["version"], historical["study_count"], row["unit"],
+                  "独立分组", historical["groups"])
         print("  公开题面", row["distributed_questions"], "公开可判分", row["public_replay"])
         print(" ", row["limitations"])

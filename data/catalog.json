@@ -5,19 +5,32 @@
   "assessments": [
     {
       "task": "practice",
-      "version": "0.5.0",
-      "study_count": 840,
-      "groups": 184,
+      "version": "0.5.1",
+      "study_count": 805,
+      "groups": 172,
       "splits": {
-        "external": 731,
-        "dev": 60,
-        "test": 49
+        "external": 712,
+        "dev": 55,
+        "test": 38
       },
-      "distributed_questions": 840,
-      "public_replay": 60,
+      "distributed_questions": 805,
+      "public_replay": 55,
       "replay_kind": "string",
       "unit": "题，按地点或关联事件分组",
-      "limitations": "仅公开开发卷判分表。测试及来源留出卷的答案由主持人保管。"
+      "limitations": "仅公开开发卷判分表。测试及来源留出卷的答案由主持人保管。",
+      "historical_study": {
+        "version": "0.5.0",
+        "study_count": 840,
+        "groups": 184,
+        "broader_groups": 60,
+        "splits": {
+          "external": 731,
+          "dev": 60,
+          "test": 49
+        },
+        "breakdown": "data/practice/breakdown-v0.5.0.json",
+        "programs": "data/practice/programs.json"
+      }
     },
     {
       "task": "knowledge",
@@ -44,12 +57,15 @@
     "data/knowledge/questions.jsonl": "09d5cee4a6e1e83589841fda223bb0976436c76ea6003cc439142e468bca930b",
     "data/open/CCWAD-v3.zip": "61e67827964a89eb63837bc2f5d3b03b2fdc1286546fd62b4fbee49ba54a9255",
     "data/open/remotesensing-17-00161-s001.zip": "a655c545b52b428311498fb86cd37dc0f2e3e518a755f5406835e8ce89d82125",
-    "data/practice/breakdown.json": "c87889cd3d9d3611fd30741e82b9ffff1301ce0dc7585b70507a19fb2b5fb95d",
-    "data/practice/development.jsonl": "44ff9882a6207cac01b95b1fa5a0bbe505af33450268451a08cbd916b82a5e1d",
-    "data/practice/practice-key.json": "5078a299bc4738d86ef05eae48bd50e45f294ae1f3fa4ab91df9525d01d0f68d",
+    "data/practice/breakdown.json": "847ab94491b15c213f28df6891482e4684a7405acc8a63ca67dddacf6fda69c4",
+    "data/practice/development.jsonl": "942895971ac1e58c339d85891ed766b14daa1d544d965c112236a701ced4b037",
+    "data/practice/practice-key.json": "da1d3aa62e8d1964d03ef6e65aef3cb55c457b07a4ba7bc33d4f7d9b3f5362f8",
     "data/practice/programs.json": "a85af122cbad13df71169846b479285da8717ef779e8492d3d8dba429e8d7484",
-    "data/practice/questions.jsonl": "c978ee6a57bd36ebeac6b255106d92803b215aad1a405ffd450aadf75e931ac1",
+    "data/practice/questions.jsonl": "47d125ba85c9d00230be3121c84aa48d878f36382e7065542e5eea30f22ce780",
     "data/source-links.json": "49fff38d0ee59483089ec662e9105ea16b66f7deec6ce5e2f1103c4277a3c5fa",
-    "data/sources.json": "fa66f528076a1001069bb3a1b9f4231ada535d916c9c57390adbee8baec62011"
-  }
+    "data/sources.json": "fa66f528076a1001069bb3a1b9f4231ada535d916c9c57390adbee8baec62011",
+    "data/practice/exclusions.json": "73fc6926883d85400738fd81d40467571fee0f97cf4c993ef51a5871512f3ed3",
+    "data/practice/breakdown-v0.5.0.json": "c87889cd3d9d3611fd30741e82b9ffff1301ce0dc7585b70507a19fb2b5fb95d"
+  },
+  "public_version": "0.5.1"
 }

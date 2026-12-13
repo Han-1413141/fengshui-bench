@@ -5,7 +5,7 @@ import json
 from score import grade, invalid_number, strict
 from summary import DATA, read, records
 
-EXAMPLE_ID = "P-77C1442C96D82A"
+EXAMPLE_ID = "P-4C7CD3788BBEB4"
 
 
 def example():

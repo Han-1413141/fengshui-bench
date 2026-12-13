@@ -2,7 +2,7 @@
   {
     "category": "actual_direction",
     "split": "external",
-    "count": 4
+    "count": 3
   },
   {
     "category": "actual_disposition",
@@ -12,7 +12,7 @@
   {
     "category": "actual_layout",
     "split": "test",
-    "count": 6
+    "count": 4
   },
   {
     "category": "actual_shortlist",
@@ -32,7 +32,7 @@
   {
     "category": "archived_change",
     "split": "external",
-    "count": 4
+    "count": 2
   },
   {
     "category": "count",
@@ -56,18 +56,13 @@
   },
   {
     "category": "placement",
-    "split": "dev",
-    "count": 5
-  },
-  {
-    "category": "placement",
     "split": "external",
-    "count": 15
+    "count": 4
   },
   {
     "category": "placement",
     "split": "test",
-    "count": 13
+    "count": 4
   },
   {
     "category": "project_action",
@@ -82,7 +77,7 @@
   {
     "category": "rebuilt_heading",
     "split": "external",
-    "count": 4
+    "count": 2
   },
   {
     "category": "short",
@@ -93,11 +88,6 @@
     "category": "shrine_heading",
     "split": "external",
     "count": 454
-  },
-  {
-    "category": "site_bearing",
-    "split": "external",
-    "count": 3
   },
   {
     "category": "site_clearance",

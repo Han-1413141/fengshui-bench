@@ -41,6 +41,25 @@ class PublicRelease(unittest.TestCase):
                     path = (d / image).resolve()
                     self.assertTrue(path.is_relative_to(d) and path.is_file())
 
+    def test_practice_exclusions(self):
+        folder = DATA / "practice"
+        row = check_files()["assessments"][0]
+        historical = row["historical_study"]
+        manifest = read(folder / "exclusions.json")
+        self.assertEqual(manifest["previous_version"], historical["version"])
+        self.assertEqual(manifest["version"], row["version"])
+        excluded = {item["id"] for item in manifest["excluded"]}
+        self.assertEqual(len(excluded), len(manifest["excluded"]))
+        self.assertTrue(excluded.isdisjoint(q["id"] for q in records(folder / "questions.jsonl")))
+        self.assertTrue(excluded.isdisjoint(read(folder / "practice-key.json")))
+        self.assertEqual(row["study_count"] + len(excluded), historical["study_count"])
+        for split, count in row["splits"].items():
+            withheld = sum(item["split"] == split for item in manifest["excluded"])
+            self.assertEqual(count + withheld, historical["splits"][split])
+            current = sum(part["count"] for part in read(folder / "breakdown.json")
+                          if part["split"] == split)
+            self.assertEqual(current, count)
+
     def test_score(self):
         for task in ("practice", "knowledge"):
             references = read(DATA / task / "practice-key.json")
