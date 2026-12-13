@@ -1,0 +1,290 @@
+{
+  "ccwad": {
+    "title": "Xue Q., Jin X., Cheng Y., Yang X. & Zhou Y. (2021) · Dataset of walled cities and urban extent in late imperial China, figshare v3. CC BY 4.0 per DataCite DOI metadata.",
+    "sha256": "61e67827964a89eb63837bc2f5d3b03b2fdc1286546fd62b4fbee49ba54a9255",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "accessed": "2026-12-13T00:19:00+08:00",
+    "url": "https://doi.org/10.6084/m9.figshare.14112968.v3",
+    "resource": "https://ndownloader.figshare.com/files/30966076",
+    "included": "open/CCWAD-v3.zip"
+  },
+  "dph": {
+    "title": "故宫博物院 · 王其亨《光绪生前于西陵金龙峪择定万年吉地的史实》",
+    "sha256": "f154d18d2fe1f03f04f858efed06e188227ae089ad1e0a90f56aa81c2abe18bc",
+    "rights": "仅链接与事实",
+    "accessed": "2026-12-12",
+    "url": "https://www.dpm.org.cn/Uploads/pdf/1533/T00094_00.pdf",
+    "resource": "https://www.dpm.org.cn/Uploads/pdf/1533/T00094_00.pdf"
+  },
+  "dphsite": {
+    "title": "故宫博物院 · 惠陵",
+    "sha256": "c0f2d3b0a39651707dda1d387f3de63940cd9b3bb135de1fff369fe0919abee1",
+    "rights": "仅链接与事实",
+    "accessed": "2026-12-12",
+    "url": "https://www.dpm.org.cn/court/system/236367.html",
+    "resource": "https://www.dpm.org.cn/court/system/236367.html"
+  },
+  "dpj": {
+    "title": "故宫博物院 · 永陵择址",
+    "sha256": "f2ec5b0dbc71b65647fec336e50c4c6b2347d340e55c3b0309514d49d8596813",
+    "rights": "仅链接与事实",
+    "accessed": "2026-12-12",
+    "url": "https://www.dpm.org.cn/Uploads/pdf/5074/T00018_00.pdf",
+    "resource": "https://www.dpm.org.cn/Uploads/pdf/5074/T00018_00.pdf"
+  },
+  "dpm": {
+    "title": "故宫博物院 · 徐鑫《慈禧陵营建之谜》",
+    "sha256": "7395d2cc349c2503315bb99118ed2f2b5f1dc4a3f47763204e8612679ad43e70",
+    "rights": "仅链接与事实",
+    "accessed": "2026-12-12",
+    "url": "https://www.dpm.org.cn/Uploads/File/2020/04/22/u5ea016e0f0fa7.pdf",
+    "resource": "https://www.dpm.org.cn/Uploads/File/2020/04/22/u5ea016e0f0fa7.pdf"
+  },
+  "dpz": {
+    "title": "故宫博物院院刊 · 论雍正帝相度“万年吉地”的几个问题",
+    "sha256": "9fc86bc7086954de93593dbcc336277123e421978e7c3a170ab7dfb940a7efd0",
+    "rights": "仅链接与事实",
+    "accessed": "2026-12-12",
+    "url": "https://www.dpm.org.cn/journal/246766.html",
+    "resource": "https://www.dpm.org.cn/Uploads/File/2018/05/31/u5b0fc60739589.pdf"
+  },
+  "gn": {
+    "title": "GeoNames geographical database · China daily extract, only used to verify site labels in sealed evidence.",
+    "sha256": "2f4122efcdc29112c08ee997682a7610af48e6bbadf57f652f5c246f6d353dbf",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "accessed": "2026-12-13T00:14:49+08:00",
+    "url": "https://download.geonames.org/export/dump/readme.txt",
+    "resource": "https://download.geonames.org/export/dump/CN.zip"
+  },
+  "hakka": {
+    "title": "客家委員會客家文化發展中心《建築與景觀圖像及後設等資料》",
+    "sha256": "ab8a21572031509c7355218e9d25a98ec7a438e70575624f5e55930ccdf519db",
+    "rights": "政府資料開放授權條款第1版。保留机构和资料标识，图像不随数据再发布。",
+    "licence": "https://data.gov.tw/license",
+    "accessed": "2026-12-13T09:21:09+08:00",
+    "url": "https://cloud.hakka.gov.tw/Pub/Opendata/DTST20260500005.csv",
+    "resource": "https://data.gov.tw/dataset/177663"
+  },
+  "hcloud": {
+    "title": "客家委員會 · 客家雲《苗栗縣伯公田野調查暨數位典藏計畫》单件资料",
+    "rights": "只留识别码、事实与校验摘要，网页和图像不转发。",
+    "accessed": "2026-12-13T09:27:00+08:00/2026-12-13T09:44:42+08:00",
+    "url": "https://cloud.hakka.gov.tw/Details?pid=275108"
+  },
+  "hgap": {
+    "title": "山塘窩伯公",
+    "sha256": "02e243d7e81e9a7c034ff8f76435845b50bc541d37ac9d9ca78e33d8383526e1",
+    "rights": "CC BY 3.0 TW +，仅抽取坐标和方向等事实。",
+    "accessed": "2026-12-13T09:48:35+08:00",
+    "url": "https://tcmb.culture.tw/zh-tw/detail?id=329530&indexCode=Culture_Place"
+  },
+  "hgeo": {
+    "title": "鹿廚坑車坪伯公",
+    "sha256": "9d4d69e8b371e3c265333fc517c3ee5a624231539a3ddf28df8c401b8018a38c",
+    "rights": "CC BY 3.0 TW +，仅抽取坐标和方向等事实。",
+    "accessed": "2026-12-13T09:48:34+08:00",
+    "url": "https://tcmb.culture.tw/zh-tw/detail?id=329473&indexCode=Culture_Place"
+  },
+  "hkg": {
+    "title": "香港特别行政区政府及有关机构拥有数据和所有复本的知识产权。来源为香港特别行政区政府空间数据共享平台，发展局、古物古蹟辦事處。",
+    "sha256": "512d3581c4fcb243c0697d4c2e03dcd0c778619259be715f09a368c4ad6d5249",
+    "rights": "https://p1static.csdi.gov.hk/csdi-webpage/doc/TNC",
+    "accessed": "2026-12-12T23:56:28+08:00",
+    "url": "https://portal.csdi.gov.hk/geoportal/?datasetId=devb_wb_rcd_1639040388709_10687&lang=zh-hk",
+    "resource": "https://portal.csdi.gov.hk/csdi-webpage/file-api?dataset_id=devb_wb_rcd_1639040388709_10687&format=geojson&layer_name=HBG_20260824_084515"
+  },
+  "hkm": {
+    "title": "香港发展局及古物古蹟辦事處 · 香港法定古蹟",
+    "sha256": "490852f1ef3c3db1e2da606d1279f02a5e3ebff1e1ab053ffec45b441fed4391",
+    "rights": "https://p1static.csdi.gov.hk/csdi-webpage/doc/TNC",
+    "accessed": "2026-12-13T01:31:30+08:00",
+    "url": "https://data.gov.hk/tc-data/dataset/hk-devb-amo-declared-monuments-with-image",
+    "resource": "https://portal.csdi.gov.hk/csdi-webpage/file-api?dataset_id=devb_wb_rcd_1639040299687_46105&format=geojson&layer_name=DM_20260130_150858"
+  },
+  "jimei": {
+    "title": "Yin, Congjian (2025). Data of the 45 ancestor hall buildings and surrounding environment in Jimei, Xiamen. Zenodo. CC BY 4.0",
+    "sha256": "b0b4a29d523df847996eac4f33472f554c158295f9516171920103ac0a6e9693",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "accessed": "2026-12-13T02:41:33+08:00",
+    "url": "https://doi.org/10.5281/zenodo.14755501",
+    "resource": "https://zenodo.org/api/records/14755501/files/data.rar/content"
+  },
+  "jimei14": {
+    "title": "Congjian Yin & Jun Shan. Buildings 15(5), 800 (2025). Figure 14",
+    "sha256": "ef9a32ee7c31a84ca6d68a4a5c87b68a0e11cf964105abaeace723d34cc5bbed",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "accessed": "2026-12-13T08:10:28+08:00",
+    "url": "https://doi.org/10.3390/buildings15050800",
+    "resource": "https://mdpi-res.com/buildings/buildings-15-00800/article_deploy/html/images/buildings-15-00800-g014-550.jpg"
+  },
+  "jimei15": {
+    "title": "Congjian Yin & Jun Shan. Buildings 15(5), 800 (2025). Figure 15",
+    "sha256": "0db45c4e7dbf1099052f5411fe56ccfe2783ad5ca27e6c4e2e314ce3651d9f46",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "accessed": "2026-12-13T08:10:29+08:00",
+    "url": "https://doi.org/10.3390/buildings15050800",
+    "resource": "https://mdpi-res.com/buildings/buildings-15-00800/article_deploy/html/images/buildings-15-00800-g015-550.jpg"
+  },
+  "jpkuro": {
+    "title": "竹富町史だより40・41，玻座真武《黒島ノート》，2『北木山風水記』にみる黒島，21–22页，引用石垣市史叢書16",
+    "sha256": "71621cc1a319f1f61b012dce1ab530d3e945acb81c13617911c7902b60b6b64c",
+    "rights": "机构公开阅读。未确认可转授权，仅保存事实转录、页码、取回方式及原件摘要。扫描图和全文不再分发。",
+    "accessed": "2026-12-13T02:03:03+08:00",
+    "url": "https://www.town.taketomi.lg.jp/sp/userfiles/files/topics/syabun/choshi/choshidayori40-41.pdf",
+    "resource": "https://www.town.taketomi.lg.jp/sp/userfiles/files/topics/syabun/choshi/choshidayori40-41.pdf"
+  },
+  "jptm": {
+    "title": "坂本磐雄、椿勝義，平坦地の集落における民家・主屋の向きについて，日本建築学会論文報告集 345，1984，189–198",
+    "sha256": "acb9688b18ecd22d1ae22db42bfc6b861451cb33c4cf1c37bba59369f29fc01b",
+    "rights": "机构公开阅读。未确认可转授权，仅保存事实转录、页码、取回方式及原件摘要。扫描图和全文不再分发。",
+    "accessed": "2026-12-13T01:59:30+08:00",
+    "url": "https://www.jstage.jst.go.jp/article/aijsaxx/345/0/345_KJ00003751213/_article/-char/ja/",
+    "resource": "https://www.jstage.jst.go.jp/article/aijsaxx/345/0/345_KJ00003751213/_pdf"
+  },
+  "jptm4": {
+    "title": "坂本磐雄、椿勝義，傾斜地および山すそに立地する集落の民家・主屋の向きについて，日本建築学会計画系論文報告集 350，1985，起页113",
+    "sha256": "766fc02a6cc7b17e64573c26e3095ba054319b5d7b7bef7ba6fef0b98f447112",
+    "rights": "机构公开阅读。未确认可转授权，仅保存事实转录、页码、取回方式及原件摘要。扫描图和全文不再分发。",
+    "accessed": "2026-12-13T08:22:07+08:00",
+    "url": "https://cir.nii.ac.jp/crid/1390001204777808128",
+    "resource": "https://www.jstage.jst.go.jp/article/aijax/350/0/350_KJ00004073894/_pdf/-char/en"
+  },
+  "jptrans2": {
+    "title": "町田宗博、都築晶子，「風水の村」序論－『北木山風水記』について，琉球大学法文学部紀要 36, 1993，99–213，册二原文及训读",
+    "sha256": "c46425369a9a48a8b08bd373191485d393239bbd55f1631a4af0101281cf196c",
+    "rights": "机构公开阅读。未确认可转授权，仅保存事实转录、页码、取回方式及原件摘要。扫描图和全文不再分发。",
+    "accessed": "2026-12-13T02:05:59+08:00",
+    "url": "https://hdl.handle.net/20.500.12000/15667",
+    "resource": "https://u-ryukyu.repo.nii.ac.jp/record/2005385/files/No36p099-2.pdf"
+  },
+  "jpya": {
+    "title": "椿勝義、坂本磐雄、北野隆，集落の風水史料及び古地図に基づく八重山地方の集落坐向，日本建築学会計画系論文集 62(500), 1997, 213–220",
+    "sha256": "b41b4d7978e39093373e13f0b1b125fc09353a1bb85627edf5bc25d38720f627",
+    "rights": "机构公开阅读。未确认可转授权，仅保存事实转录、页码、取回方式及原件摘要。扫描图和全文不再分发。",
+    "accessed": "2026-12-13T01:59:23+08:00",
+    "url": "https://doi.org/10.3130/aija.62.213_4",
+    "resource": "https://www.jstage.jst.go.jp/article/aija/62/500/62_KJ00004222294/_pdf"
+  },
+  "km": {
+    "title": "臺大建築與城鄉研究學報 · 金門風獅爺調查",
+    "sha256": "1e9779ef0e23ac508e0dc777d63a571f6820e690dabd09f0bdef3a3c76ad6b1a",
+    "rights": "仅链接与事实",
+    "accessed": "2026-12-12",
+    "url": "https://doi.org/10.6154/JBP.1990.5.003",
+    "resource": "https://bp.ntu.edu.tw/001/Upload/1352/ckfile/e9c8d991-0dd0-4919-8de5-5a74aa80a299.pdf"
+  },
+  "ming": {
+    "title": "Norma Camilla Baratta & Giulio Magli · Remote Sensing 17(1) 161 (2025) · article and linked supplement CC BY 4.0",
+    "sha256": "a655c545b52b428311498fb86cd37dc0f2e3e518a755f5406835e8ce89d82125",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "accessed": "2026-12-12T23:56:22+08:00",
+    "url": "https://doi.org/10.3390/rs17010161",
+    "resource": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-17-00161/article_deploy/remotesensing-17-00161-s001.zip",
+    "included": "open/remotesensing-17-00161-s001.zip"
+  },
+  "nag": {
+    "title": "韓忠漢《樂安邑城民俗마을의 住空間 變容과 保全에 關한 研究》，朝鮮大學校建築工學科博士学位论文，2007年2月",
+    "rights": "大学机构库公开阅读。许可未核，不随附全文、表格图像或居民姓名住址。方向等事实按页定位。",
+    "accessed": "2026-12-13T09:13:26+08:00",
+    "url": "https://oak.chosun.ac.kr/bitstream/2020.oak/6568/2/%EF%A4%94%E5%AE%89%E9%82%91%E5%9F%8E%E6%B0%91%E4%BF%97%EB%A7%88%EC%9D%84%EC%9D%98%20%E4%BD%8F%E7%A9%BA%E9%96%93%20%E8%AE%8A%E5%AE%B9%EA%B3%BC%20%E4%BF%9D%E5%85%A8%EC%97%90%20%E9%97%9C%ED%95%9C%20%E7%A1%8F%E7%A9%B6.pdf#page=180",
+    "resource": "https://oak.chosun.ac.kr/handle/2020.oak/6568"
+  },
+  "nrct": {
+    "title": "『日本歴史地名大系』地名項目データセット（CODH作成）doi:10.20676/00000448。行政地名的位置由资料编者估计，参照时与聚落调查分开处理。",
+    "sha256": "27649b82fcc0a7b42dda253a03a375ac3b167296d48be504a5a1bdb976a3a6e2",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "accessed": "2026-12-13T08:21:21+08:00",
+    "url": "https://geoshape.ex.nii.ac.jp/nrct/",
+    "resource": "https://geoshape.ex.nii.ac.jp/nrct/resource/48/index.html"
+  },
+  "ntu2008": {
+    "title": "韓可宗、洪瑞嬣，〈風水專家意見一致性之實證研究〉，《地理學報》第53期，2008，27–47页",
+    "sha256": "e2b7c289e4c7a13f04282ffec207e6f403e0a11a124deba6d401c26b74b7c27b",
+    "rights": "台湾大学地理环境资源学系公开论文，未取得全文再发布许可。仅作本机复查。",
+    "accessed": "2026-12-13T11:39:32+08:00",
+    "url": "https://www.geog.ntu.edu.tw/images/journal1/G53-02.pdf",
+    "resource": "https://www.geog.ntu.edu.tw/index.php/tw/journal/volumns/m-journal41-60-tw"
+  },
+  "sillok": {
+    "title": "교육부 국사편찬위원회_조선왕조실록 정보_실록원문_20260821",
+    "sha256": "56d2e3c54e5e8df349af12239d5b38355fefa0bb3b9984e14a4171d6735de85d",
+    "rights": "KOGL-1",
+    "accessed": "2026-12-12",
+    "retrieved": "2026-12-12T22:47:22+08:00",
+    "url": "https://www.data.go.kr/data/15053647/fileData.do"
+  },
+  "sjw": {
+    "title": "교육부 국사편찬위원회_승정원일기 정보_20260818",
+    "sha256": "f0427d0a7a7d75c3f4b732a88dbba8f68ca55e864535bc52f26bab560b636cda",
+    "rights": "KOGL-1",
+    "accessed": "2026-12-12",
+    "retrieved": "2026-12-12T23:03:24+08:00",
+    "url": "https://www.data.go.kr/data/15064218/fileData.do"
+  },
+  "srda06": {
+    "title": "韓可宗等，E94005 研究报告，中央研究院学术调查研究资料库",
+    "sha256": "6a38fdd00594c23eabc5a7b679604aebf2cb2b5acc54a701ff85e843bccc6594",
+    "rights": "公开附件按 SRDA 研究用途核验。未取用会员微观数据，不随附问卷图、问卷全文或个人资料。",
+    "accessed": "2026-12-13T11:41:52+08:00",
+    "url": "https://srda.sinica.edu.tw/file/e865b3b3-2794-4b0d-ac9a-247468b738ed",
+    "resource": "https://doi.org/10.6141/TW-SRDA-E94005-1"
+  },
+  "srda_q6": {
+    "title": "韓可宗，E94005 風水專家意見一致性及可信度之實證研究，中央研究院学术调查研究资料库调查问卷",
+    "sha256": "17f565e479a5e42b333f3c4148aea102343d459791038c87f785f8909a50f66f",
+    "rights": "公开附件按 SRDA 研究用途核验。未取用会员微观数据，不随附问卷图、问卷全文或个人资料。",
+    "accessed": "2026-12-13T11:41:50+08:00",
+    "url": "https://srda.sinica.edu.tw/file/22f992f3-5205-4a59-93eb-f6a3c55c7e3c",
+    "resource": "https://doi.org/10.6141/TW-SRDA-E94005-1"
+  },
+  "terrain": {
+    "title": "Mapzen · Terrain Tiles (AWS, HGT)",
+    "rights": "https://raw.githubusercontent.com/tilezen/joerd/master/docs/attribution.md",
+    "accessed": "2026-12-12",
+    "url": "https://registry.opendata.aws/terrain-tiles/"
+  },
+  "terrain-z9": {
+    "title": "Mapzen Terrain Tiles, Terrarium zoom 9",
+    "rights": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "accessed": "2026-12-13",
+    "url": "https://registry.opendata.aws/terrain-tiles/"
+  },
+  "tw11": {
+    "title": "文化部文化資產局 · 文資局古蹟",
+    "sha256": "63f53894e8b41ef99c53cafdad2b9dae57efbc2de9a3a31b425c417dcd4822ab",
+    "rights": "OGDL-1.0",
+    "accessed": "2026-12-12",
+    "url": "https://data.gov.tw/dataset/6246",
+    "resource": "https://data.boch.gov.tw/opendata/v2/assetsCase/1.1.json"
+  },
+  "tw12": {
+    "title": "文化部文化資產局 · 文資局歷史建築",
+    "sha256": "b6c4caa4c800d6097ba4862872abfd267e63f6a0b90a15d5d5f6c8188584b39f",
+    "rights": "OGDL-1.0",
+    "accessed": "2026-12-12",
+    "url": "https://data.gov.tw/dataset/6965",
+    "resource": "https://data.boch.gov.tw/opendata/v2/assetsCase/1.2.json"
+  },
+  "yaesetown": {
+    "title": "八重瀬町行政区ごとの紹介 · 安里、与座两条",
+    "sha256": "d47a6d993fdea68d0de0c81838cbcaaa3b3877f58263907aabe796f749be8099",
+    "rights": "机构公开阅读。未确认可转授权，仅保存事实转录、页码、取回方式及原件摘要。扫描图和全文不再分发。",
+    "accessed": "2026-12-13T08:30:23+08:00",
+    "url": "https://www.town.yaese.lg.jp/docs/2014022800089/",
+    "resource": "https://www.town.yaese.lg.jp/docs/2014022800089/"
+  },
+  "yunlin": {
+    "title": "黃衍明主持《雲林縣詔安客家聚落空間結構之研究》，行政院客家委员会99年度补助，国立云林科技大学子计划三（2010）",
+    "rights": "主管机构公开研究成果，未确认可再分发授权。仅存调查事实、异文核对与定位，原图和全文向主管机构取阅。",
+    "accessed": "2026-12-13T08:46:56+08:00",
+    "url": "https://www.hakka.gov.tw/File/Attach/38661/File_78600.pdf",
+    "resource": "https://www.hakka.gov.tw/File/Attach/38661/File_78600.pdf"
+  },
+  "yunlin_names": {
+    "title": "黃衍明、張純鳳《雲林縣詔安客家聚落生活圈與客語使用之關係》，国立云林科技大学诏安客家研究卓越计划",
+    "rights": "主管机构公开研究成果，未确认可再分发授权。仅存调查事实、异文核对与定位，原图和全文向主管机构取阅。",
+    "accessed": "2026-12-13T08:46:56+08:00",
+    "url": "https://www.hakka.gov.tw/File/Attach/38744/File_72761.pdf",
+    "resource": "https://www.hakka.gov.tw/File/Attach/38744/File_72761.pdf"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "abstain": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "access": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "access_south": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "below_peak": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "change_site": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "decline": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "downhill": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "east": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "first": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.5,
+        "answered": 2,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "house": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "house_front": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "implement": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "landform": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "longest": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "meridian": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "negative": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.5,
+        "answered": 2,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "positive": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.5,
+        "answered": 2,
+        "coverage": 1.0,
+        "hits": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "preserve_gate": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "relief": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "relocate": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "retain_site": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "rotated": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "shore": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "slope": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "south": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "southeast": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "southwest": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "surface": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 1.0,
+        "answered": 2,
+        "coverage": 1.0,
+        "hits": 2,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "uniform": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 2,
+        "coverage": 1.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  },
+  "village": {
+    "paired": {},
+    "primary": {
+      "well_yield": {
+        "accuracy": 0.0,
+        "answered": 0,
+        "coverage": 0.0,
+        "hits": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2
+      }
+    }
+  }
+}

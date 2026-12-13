@@ -1,0 +1,62 @@
+[
+  {
+    "category": "应用",
+    "split": "dev",
+    "count": 6
+  },
+  {
+    "category": "应用",
+    "split": "external",
+    "count": 33
+  },
+  {
+    "category": "应用",
+    "split": "test",
+    "count": 49
+  },
+  {
+    "category": "推理",
+    "split": "dev",
+    "count": 3
+  },
+  {
+    "category": "推理",
+    "split": "external",
+    "count": 26
+  },
+  {
+    "category": "推理",
+    "split": "test",
+    "count": 43
+  },
+  {
+    "category": "理解",
+    "split": "dev",
+    "count": 2
+  },
+  {
+    "category": "理解",
+    "split": "external",
+    "count": 17
+  },
+  {
+    "category": "理解",
+    "split": "test",
+    "count": 30
+  },
+  {
+    "category": "辨析",
+    "split": "dev",
+    "count": 4
+  },
+  {
+    "category": "辨析",
+    "split": "external",
+    "count": 27
+  },
+  {
+    "category": "辨析",
+    "split": "test",
+    "count": 39
+  }
+]

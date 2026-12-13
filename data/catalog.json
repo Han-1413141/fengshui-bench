@@ -1,0 +1,55 @@
+{
+  "schema": "five-arts/public-1",
+  "name": "风水选址与建筑布局 AI 基准集",
+  "source_version": "0.5.0",
+  "assessments": [
+    {
+      "task": "practice",
+      "version": "0.5.0",
+      "study_count": 840,
+      "groups": 184,
+      "splits": {
+        "external": 731,
+        "dev": 60,
+        "test": 49
+      },
+      "distributed_questions": 840,
+      "public_replay": 60,
+      "replay_kind": "string",
+      "unit": "题，按地点或关联事件分组",
+      "limitations": "仅公开开发卷判分表。测试及来源留出卷的答案由主持人保管。"
+    },
+    {
+      "task": "knowledge",
+      "version": "0.5.0",
+      "study_count": 279,
+      "groups": 13,
+      "splits": {
+        "test": 161,
+        "external": 103,
+        "dev": 15
+      },
+      "distributed_questions": 279,
+      "public_replay": 15,
+      "replay_kind": "string",
+      "unit": "题，按文献家族分组",
+      "limitations": "仅公开开发卷判分表。测试及来源留出卷的答案由主持人保管。"
+    }
+  ],
+  "sha256": {
+    "data/knowledge/breakdown.json": "d169e5802e9477a143ac78569c61d8ea1579ad5181f6c4e2837bef5aa30b6ec6",
+    "data/knowledge/development.jsonl": "b0342d76f365ae7f0fc3ebccd694c6ec9f036f3df3082e25e9ea12de71caa0fa",
+    "data/knowledge/practice-key.json": "fafac275f7d2948c1584b795b64643241c4fcfcf86032475a347221658262ff5",
+    "data/knowledge/programs.json": "a5feb71b887ab6299882e40d9112e6b97793976df0ac5d32812c7d4d57bec3ff",
+    "data/knowledge/questions.jsonl": "09d5cee4a6e1e83589841fda223bb0976436c76ea6003cc439142e468bca930b",
+    "data/open/CCWAD-v3.zip": "61e67827964a89eb63837bc2f5d3b03b2fdc1286546fd62b4fbee49ba54a9255",
+    "data/open/remotesensing-17-00161-s001.zip": "a655c545b52b428311498fb86cd37dc0f2e3e518a755f5406835e8ce89d82125",
+    "data/practice/breakdown.json": "c87889cd3d9d3611fd30741e82b9ffff1301ce0dc7585b70507a19fb2b5fb95d",
+    "data/practice/development.jsonl": "44ff9882a6207cac01b95b1fa5a0bbe505af33450268451a08cbd916b82a5e1d",
+    "data/practice/practice-key.json": "5078a299bc4738d86ef05eae48bd50e45f294ae1f3fa4ab91df9525d01d0f68d",
+    "data/practice/programs.json": "a85af122cbad13df71169846b479285da8717ef779e8492d3d8dba429e8d7484",
+    "data/practice/questions.jsonl": "c978ee6a57bd36ebeac6b255106d92803b215aad1a405ffd450aadf75e931ac1",
+    "data/source-links.json": "49fff38d0ee59483089ec662e9105ea16b66f7deec6ce5e2f1103c4277a3c5fa",
+    "data/sources.json": "fa66f528076a1001069bb3a1b9f4231ada535d916c9c57390adbee8baec62011"
+  }
+}

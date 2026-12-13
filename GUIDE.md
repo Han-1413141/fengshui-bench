@@ -1,0 +1,39 @@
+# 风水选址与建筑布局的出题与评分方法
+
+[返回 AI 基准集首页](README.md)
+
+| 任务 | 开发 | 测试 | 来源留出 | 合计 |
+| --- | ---: | ---: | ---: | ---: |
+| 实际决定与现场复原 | 60 | 49 | 731 | 840 |
+| 文献理解与应用 | 15 | 161 | 103 | 279 |
+
+实测题按地点或关联事件可分为 184 组。把共享候选地点、来源和地区的材料进一步合并，得到 60 组。知识题涉及 13 个文献家族。全部题面可以下载，**开发卷共 75 题可直接离线判分**。其他答案由主持人分开保管。
+
+## 怎么测试模型
+
+下载[实测开发卷](data/practice/development.jsonl)或[知识开发卷](data/knowledge/development.jsonl)。每行独立给模型看 `input` 和 `prompt`。有备选项时回答选项原文，数值也按题目要求写成字符串。每题保存一行 JSON，保留 `id`，在 `answer` 中写答案，弃答填 `null`。技术失败用 `error` 替代 `answer`，另存完整原始输出。模型只能读当次题面。
+
+在仓库根目录用 Python 3.11 或更新版本运行。第一条命令核对文件并显示规模，后两条分别评估两种能力。评分不调用其他模型。
+
+```sh
+python -X utf8 summary.py
+python -X utf8 score.py practice local/answers.jsonl
+python -X utf8 score.py knowledge local/knowledge.jsonl
+```
+
+评分统一全半角并移除空白，再比对已登记的答案。程序分别报告全卷正确率、有效回答覆盖率和已答正确率，缺答留在全卷分母。评分器拒收重复题号和其他分卷的题号。首答和补答请分开保存。
+
+## 怎样解释结果
+
+历史上的实际决定和根据现场资料还原的布局应分开计分。比如在 39 个实录选址、迁改和布置决定中，恒选第一项的程序命中 12 个。另有一批地形朝向题集中在同一地区，题数远多于独立地点组。报告分项时应注明分组、资料年月和可见条件，不能把朝向吻合解释成吉凶或干预效果。
+
+[实测分项](data/practice/breakdown.json) · [实测程序对照](data/practice/programs.json) · [知识分项](data/knowledge/breakdown.json) · [知识程序对照](data/knowledge/programs.json)
+
+## 数据出处
+
+- Xue Q.、Jin X.、Cheng Y.、Yang X. 与 Zhou Y. 的 [CCWAD v3 城市资料](https://doi.org/10.6084/m9.figshare.14112968.v3)，附[原始压缩包](data/open/CCWAD-v3.zip)。
+- Norma Camilla Baratta 和 Giulio Magli 的 [Remote Sensing 论文](https://doi.org/10.3390/rs17010161)，附[原始补充材料](data/open/remotesensing-17-00161-s001.zip)。
+- 上述两份开放原件按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 保留原包。城市资料用于独立的参照任务。有关城市主轴、城垣网格与图角的附测均未计入 840 题。
+- 古籍题注明底本。部分转录据中文维基文库和 Kanripo 的[《青囊奥语》](https://github.com/kanripo/KR3g0023)、[《天玉经》](https://github.com/kanripo/KR3g0024)等资料整理。电子转录与衍生内容沿用各来源署名和相同方式共享条款。其他档案、调查与史料参见[来源目录](data/sources.json)及[辅助资料链接](data/source-links.json)。
+
+当前版本为 0.5.0。[题量与校验信息](data/catalog.json) · [五术基准集总目录](https://github.com/Han-1413141/five-arts-bench)

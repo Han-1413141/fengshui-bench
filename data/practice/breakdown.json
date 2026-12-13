@@ -1,0 +1,152 @@
+[
+  {
+    "category": "actual_direction",
+    "split": "external",
+    "count": 4
+  },
+  {
+    "category": "actual_disposition",
+    "split": "dev",
+    "count": 1
+  },
+  {
+    "category": "actual_layout",
+    "split": "test",
+    "count": 6
+  },
+  {
+    "category": "actual_shortlist",
+    "split": "dev",
+    "count": 1
+  },
+  {
+    "category": "actual_shortlist",
+    "split": "external",
+    "count": 30
+  },
+  {
+    "category": "actual_shortlist",
+    "split": "test",
+    "count": 1
+  },
+  {
+    "category": "archived_change",
+    "split": "external",
+    "count": 4
+  },
+  {
+    "category": "count",
+    "split": "test",
+    "count": 2
+  },
+  {
+    "category": "gate_sector",
+    "split": "external",
+    "count": 21
+  },
+  {
+    "category": "historical_house_mode",
+    "split": "external",
+    "count": 16
+  },
+  {
+    "category": "moisture",
+    "split": "external",
+    "count": 8
+  },
+  {
+    "category": "placement",
+    "split": "dev",
+    "count": 5
+  },
+  {
+    "category": "placement",
+    "split": "external",
+    "count": 15
+  },
+  {
+    "category": "placement",
+    "split": "test",
+    "count": 13
+  },
+  {
+    "category": "project_action",
+    "split": "external",
+    "count": 1
+  },
+  {
+    "category": "proposal_execution",
+    "split": "external",
+    "count": 36
+  },
+  {
+    "category": "rebuilt_heading",
+    "split": "external",
+    "count": 4
+  },
+  {
+    "category": "short",
+    "split": "external",
+    "count": 1
+  },
+  {
+    "category": "shrine_heading",
+    "split": "external",
+    "count": 454
+  },
+  {
+    "category": "site_bearing",
+    "split": "external",
+    "count": 3
+  },
+  {
+    "category": "site_clearance",
+    "split": "external",
+    "count": 1
+  },
+  {
+    "category": "site_treatment",
+    "split": "external",
+    "count": 18
+  },
+  {
+    "category": "site_works",
+    "split": "external",
+    "count": 2
+  },
+  {
+    "category": "stone_obstacle",
+    "split": "external",
+    "count": 3
+  },
+  {
+    "category": "survey_direction",
+    "split": "dev",
+    "count": 53
+  },
+  {
+    "category": "survey_direction",
+    "split": "external",
+    "count": 18
+  },
+  {
+    "category": "survey_direction",
+    "split": "test",
+    "count": 27
+  },
+  {
+    "category": "survey_house_mode",
+    "split": "external",
+    "count": 60
+  },
+  {
+    "category": "temple_heading",
+    "split": "external",
+    "count": 30
+  },
+  {
+    "category": "well_yield",
+    "split": "external",
+    "count": 2
+  }
+]
