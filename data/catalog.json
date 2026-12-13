@@ -1,6 +1,6 @@
 {
   "schema": "five-arts/public-1",
-  "name": "风水选址与建筑布局 AI 基准集",
+  "name": "风水选址与建筑朝向 AI 基准集",
   "source_version": "0.6.1",
   "assessments": [
     {
@@ -17,7 +17,7 @@
       "public_replay": 55,
       "replay_kind": "string",
       "unit": "题，按地点或关联事件分组",
-      "limitations": "仅公开开发卷判分表。测试及来源留出卷的答案由主持人保管。",
+      "limitations": "本地评分覆盖开发卷的 53 道调查朝向题和 2 道选址决定题。454 道乡土祭祀点朝向题全部归入来源留出卷。",
       "historical_study": {
         "version": "0.6.0",
         "study_count": 846,
@@ -46,7 +46,7 @@
       "public_replay": 15,
       "replay_kind": "string",
       "unit": "题，按文献家族分组",
-      "limitations": "仅公开开发卷判分表。测试及来源留出卷的答案由主持人保管。"
+      "limitations": "本地评分仅覆盖《宅经》四库全书本的 15 道开发题。完整知识卷涉及 14 个文献家族。"
     }
   ],
   "sha256": {

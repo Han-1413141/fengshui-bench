@@ -2,6 +2,7 @@
 import argparse
 import json
 from pathlib import Path
+import re
 import unicodedata
 from summary import DATA, records, read
 
@@ -28,6 +29,8 @@ def submissions(path, expected):
         key = row["id"]
         if not isinstance(key, str) or key not in expected or key in found:
             raise ValueError(f"第 {n} 行题号重复，或不属于该公开计分卷")
+        if "error" in row and not (isinstance(row["error"], str) and row["error"].strip()):
+            raise ValueError(f"第 {n} 行的 error 应为非空字符串")
         found[key] = row
     return found
 
@@ -45,10 +48,25 @@ def ratio(n, d):
     return round(n / d, 8) if d else None
 
 
-def grade(task, answer, reference):
+def grade(task, answer, reference, question=None):
     check(isinstance(answer, str) and 0 < len(answer.strip()) <= 120)
+    value = normalize(answer)
     expected = {normalize(s) for s in reference["accepted"]}
-    return normalize(answer) in expected, None
+    if question is not None:
+        inputs = question["input"]
+        for field in ("作答范围", "备选", "实录方案"):
+            if field in inputs:
+                # 实录方案以地点代号为键，其余两项直接列出可选值。
+                check(value in {normalize(option) for option in inputs[field]})
+        prompt = question["prompt"]
+        if "只答阿拉伯数字" in prompt:
+            check(re.fullmatch(r"[0-9]+", value))
+            return int(value) in {int(s) for s in expected}, None
+        if "请写原文两字" in prompt:
+            check(len(value) == 2)
+        if "按“第几虚”或“第几实”答" in prompt:
+            check(re.fullmatch(r"第(?:[0-9]+|[〇零一二三四五六七八九十百千万萬两兩]+)[虚虛实實]", value))
+    return value in expected, None
 
 
 def extra_metrics(rows, n, task):
@@ -57,6 +75,7 @@ def extra_metrics(rows, n, task):
 
 def score(task, path):
     keys = read(DATA / task / "practice-key.json")
+    questions = {q["id"]: q for q in records(DATA / task / "development.jsonl")}
     answers = submissions(path, keys)
     totals = dict(correct=0, wrong=0, abstain=0, invalid=0, error=0, missing=0)
     metrics = []
@@ -72,7 +91,7 @@ def score(task, path):
             totals["abstain"] += 1
             continue
         try:
-            correct, result = grade(task, row["answer"], reference)
+            correct, result = grade(task, row["answer"], reference, questions[ident])
         except ValueError:
             totals["invalid"] += 1
             continue
