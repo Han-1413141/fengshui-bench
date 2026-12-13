@@ -1,48 +1,48 @@
 {
   "schema": "five-arts/public-1",
   "name": "风水选址与建筑布局 AI 基准集",
-  "source_version": "0.5.0",
+  "source_version": "0.6.1",
   "assessments": [
     {
       "task": "practice",
-      "version": "0.5.1",
-      "study_count": 805,
-      "groups": 172,
+      "version": "0.6.1",
+      "study_count": 811,
+      "groups": 173,
       "splits": {
-        "external": 712,
+        "external": 718,
         "dev": 55,
         "test": 38
       },
-      "distributed_questions": 805,
+      "distributed_questions": 811,
       "public_replay": 55,
       "replay_kind": "string",
       "unit": "题，按地点或关联事件分组",
       "limitations": "仅公开开发卷判分表。测试及来源留出卷的答案由主持人保管。",
       "historical_study": {
-        "version": "0.5.0",
-        "study_count": 840,
-        "groups": 184,
-        "broader_groups": 60,
+        "version": "0.6.0",
+        "study_count": 846,
+        "groups": 185,
         "splits": {
-          "external": 731,
+          "external": 737,
           "dev": 60,
           "test": 49
         },
-        "breakdown": "data/practice/breakdown-v0.5.0.json",
+        "broader_groups": 61,
+        "breakdown": "data/practice/breakdown-v0.6.0.json",
         "programs": "data/practice/programs.json"
       }
     },
     {
       "task": "knowledge",
-      "version": "0.5.0",
-      "study_count": 279,
-      "groups": 13,
+      "version": "0.6.0",
+      "study_count": 305,
+      "groups": 14,
       "splits": {
         "test": 161,
-        "external": 103,
+        "external": 129,
         "dev": 15
       },
-      "distributed_questions": 279,
+      "distributed_questions": 305,
       "public_replay": 15,
       "replay_kind": "string",
       "unit": "题，按文献家族分组",
@@ -50,22 +50,22 @@
     }
   ],
   "sha256": {
-    "data/knowledge/breakdown.json": "d169e5802e9477a143ac78569c61d8ea1579ad5181f6c4e2837bef5aa30b6ec6",
+    "data/knowledge/breakdown.json": "19ce7a14089a0c7c53787351451a58033100846f3a5cd621884ac52788b52feb",
     "data/knowledge/development.jsonl": "b0342d76f365ae7f0fc3ebccd694c6ec9f036f3df3082e25e9ea12de71caa0fa",
     "data/knowledge/practice-key.json": "fafac275f7d2948c1584b795b64643241c4fcfcf86032475a347221658262ff5",
-    "data/knowledge/programs.json": "a5feb71b887ab6299882e40d9112e6b97793976df0ac5d32812c7d4d57bec3ff",
-    "data/knowledge/questions.jsonl": "09d5cee4a6e1e83589841fda223bb0976436c76ea6003cc439142e468bca930b",
+    "data/knowledge/programs.json": "890161836e9721edf93ec109df15f25a961b4570deaf112a81991969f77dbf47",
+    "data/knowledge/questions.jsonl": "fc54caebbd713054dccf1b401042ea1247a391b26da6da9c0626a2e3564b6a8a",
     "data/open/CCWAD-v3.zip": "61e67827964a89eb63837bc2f5d3b03b2fdc1286546fd62b4fbee49ba54a9255",
     "data/open/remotesensing-17-00161-s001.zip": "a655c545b52b428311498fb86cd37dc0f2e3e518a755f5406835e8ce89d82125",
-    "data/practice/breakdown.json": "847ab94491b15c213f28df6891482e4684a7405acc8a63ca67dddacf6fda69c4",
+    "data/practice/breakdown-v0.5.0.json": "c87889cd3d9d3611fd30741e82b9ffff1301ce0dc7585b70507a19fb2b5fb95d",
+    "data/practice/breakdown-v0.6.0.json": "3dd1aaff56d7c3148e9ee28f9dcd029a9fff357ca8c621fd7487d2426a99e77f",
+    "data/practice/breakdown.json": "ad23ab21eff3c968bf966a1879d6328f57ce8dd0e76e78bff5f22fb3656ece79",
     "data/practice/development.jsonl": "942895971ac1e58c339d85891ed766b14daa1d544d965c112236a701ced4b037",
+    "data/practice/exclusions.json": "233fae8d0f0920f28b762073d0d29663d853f61108c82d786b19129e17059a9e",
     "data/practice/practice-key.json": "da1d3aa62e8d1964d03ef6e65aef3cb55c457b07a4ba7bc33d4f7d9b3f5362f8",
-    "data/practice/programs.json": "a85af122cbad13df71169846b479285da8717ef779e8492d3d8dba429e8d7484",
-    "data/practice/questions.jsonl": "47d125ba85c9d00230be3121c84aa48d878f36382e7065542e5eea30f22ce780",
-    "data/source-links.json": "49fff38d0ee59483089ec662e9105ea16b66f7deec6ce5e2f1103c4277a3c5fa",
-    "data/sources.json": "fa66f528076a1001069bb3a1b9f4231ada535d916c9c57390adbee8baec62011",
-    "data/practice/exclusions.json": "73fc6926883d85400738fd81d40467571fee0f97cf4c993ef51a5871512f3ed3",
-    "data/practice/breakdown-v0.5.0.json": "c87889cd3d9d3611fd30741e82b9ffff1301ce0dc7585b70507a19fb2b5fb95d"
-  },
-  "public_version": "0.5.1"
+    "data/practice/programs.json": "add77b80ae1e3c41e8c0182a5003fb4c2e282e689217501d7422cd3c13d4adad",
+    "data/practice/questions.jsonl": "c506bbcf59dccec4d87e705e90148ae1d4c77b15efcfa9840b3ba93552154c38",
+    "data/source-links.json": "6cca8618fef286507ecc8812560fac8110491166d29bd0044cfbe1340c49da9a",
+    "data/sources.json": "0b0df6510fde0ff0968df1df96d75c6a2746b844ca4f5f1dd491bb2dcfb07fae"
+  }
 }

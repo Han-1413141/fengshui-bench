@@ -31,8 +31,8 @@ python -X utf8 example.py --check
 
 | 想测什么 | 所有公开题目 | 附答案、可本地评分 |
 | --- | --- | --- |
-| 根据地形、备选地点和建筑资料判断实际选择、朝向或布局 | [805 道选址与布局题](data/practice/questions.jsonl) | [55 道开发题](data/practice/development.jsonl) |
-| 读懂指定版本的风水文献并应用其中的规则 | [279 道知识题](data/knowledge/questions.jsonl) | [15 道开发题](data/knowledge/development.jsonl) |
+| 据地形和建筑资料判断选址、朝向、布局或震害等级 | [811 道选址与布局题](data/practice/questions.jsonl) | [55 道开发题](data/practice/development.jsonl) |
+| 读懂风水文献、辨识罗盘用法和测量条件 | [305 道知识题](data/knowledge/questions.jsonl) | [15 道开发题](data/knowledge/development.jsonl) |
 
 每次只把一道题的 `input` 和 `prompt` 发给模型，按示例保存每题的原始题号和回答。把实测卷的答卷存为 `answers.jsonl` 后运行以下命令。
 
@@ -42,8 +42,8 @@ python -X utf8 score.py practice answers.jsonl
 
 ## 怎么读成绩
 
-公开实测卷 0.5.1 有 805 题，来自 172 组地点或相关事件。报告成绩时，选址决定、朝向和宅院布局分别列出。原版 0.5.0 有 840 题，35 道因缺少可约束答案的位置、朝向或尺寸线索退出正式卷。[查看逐题记录](data/practice/exclusions.json)。
+公开实测卷 0.6.1 有 811 题，来自 173 组地点或相关事件。报告成绩时，选址决定、朝向和宅院布局分别列出。原版 0.6.0 有 846 题，35 道因缺少可约束答案的位置、朝向或尺寸线索退出正式卷。[查看逐题记录](data/practice/exclusions.json)。
 
-原版程序成绩按当时的题集保留。固定选第一项的程序在原版 39 个选址、迁改和布置决定中答对 12 个。
+6 处历史建筑的震后鉴定案例来自同一次地震，按一组报告。原有程序成绩仍对应 0.6.0 的题集。固定选第一项的程序在原版 39 个选址、迁改和布置决定中答对 12 个。
 
 [评分和分卷指南](GUIDE.md) · [原始开放数据](data/open) · [资料来源](data/sources.json) · [原版程序成绩](data/practice/programs.json) · [五术 AI 基准集总目录](https://github.com/Han-1413141/five-arts-bench)

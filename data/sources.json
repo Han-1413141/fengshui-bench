@@ -8,6 +8,13 @@
     "resource": "https://ndownloader.figshare.com/files/30966076",
     "included": "open/CCWAD-v3.zip"
   },
+  "cwa921": {
+    "title": "中央气象局地震测报中心，第043号有感地震报告（当前展示版本）",
+    "url": "https://scweb.cwa.gov.tw/special/19990921/1999092101471273043.htm",
+    "rights": "机构网站公开查阅。仅保留本机核字缓存和定位事实，不附网页图文。",
+    "accessed": "2026-12-13T12:05:26+08:00",
+    "sha256": "5e67d03467c043da144bd8745d78688f8afd760071583309b9a75d32a2784ec6"
+  },
   "dph": {
     "title": "故宫博物院 · 王其亨《光绪生前于西陵金龙峪择定万年吉地的史实》",
     "sha256": "f154d18d2fe1f03f04f858efed06e188227ae089ad1e0a90f56aa81c2abe18bc",
@@ -182,6 +189,20 @@
     "resource": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-17-00161/article_deploy/remotesensing-17-00161-s001.zip",
     "included": "open/remotesensing-17-00161-s001.zip"
   },
+  "moi19": {
+    "title": "内政部台湾宗教文化地图，圣王庙，编号19",
+    "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=19",
+    "rights": "机构网站公开查阅。仅保留本机核字缓存和定位事实，不附网页图文。",
+    "accessed": "2026-12-13T12:05:30+08:00",
+    "sha256": "fe508b8c857f8150905e0ee29ed6a41710a9a345a5a5078bb9afb5372eac8ffe"
+  },
+  "moi259": {
+    "title": "内政部台湾宗教文化地图，鹿港天后宫，编号259",
+    "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=259",
+    "rights": "机构网站公开查阅。仅保留本机核字缓存和定位事实，不附网页图文。",
+    "accessed": "2026-12-13T12:05:42+08:00",
+    "sha256": "3a81aeb410dce1656f3eaa8cab26bffb650f4f498aa1b22467e30aeb8d4e0a17"
+  },
   "nag": {
     "title": "韓忠漢《樂安邑城民俗마을의 住空間 變容과 保全에 關한 研究》，朝鮮大學校建築工學科博士学位论文，2007年2月",
     "rights": "大学机构库公开阅读。许可未核，不随附全文、表格图像或居民姓名住址。方向等事实按页定位。",
@@ -204,6 +225,13 @@
     "accessed": "2026-12-13T11:39:32+08:00",
     "url": "https://www.geog.ntu.edu.tw/images/journal1/G53-02.pdf",
     "resource": "https://www.geog.ntu.edu.tw/index.php/tw/journal/volumns/m-journal41-60-tw"
+  },
+  "quake_book": {
+    "title": "黃秀政等，《九二一震災災後重建實錄》2005，第四篇公共建设重建，九二一文化資產搶救小組供表",
+    "url": "https://jcshieh.tw/wp-content/uploads/2017/03/%E7%81%BD%E5%BE%8C%E9%87%8D%E5%BB%BA%E5%AF%A6%E9%8C%84%E7%AC%AC%E5%9B%9B%E7%AF%87%EF%BC%9A%E5%85%AC%E5%85%B1%E5%BB%BA%E8%A8%AD%E9%87%8D%E5%BB%BA.pdf",
+    "resource": "https://tcmb.culture.tw/zh-tw/detail?id=553604&indexCode=Culture_Place",
+    "rights": "编著版权归原权利人。仅引用逐项判定、表号和核对位置，不附原书。",
+    "accessed": "2026-12-13"
   },
   "sillok": {
     "title": "교육부 국사편찬위원회_조선왕조실록 정보_실록원문_20260821",
